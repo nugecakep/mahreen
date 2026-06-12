@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mahreen Indonesia — Platform kreatif dan digital untuk mengajak generasi muda Indonesia berkarya melalui kreativitas dan teknologi. #BerkaryaUntukIndonesia">
+    <meta name="keywords" content="Mahreen Indonesia, Berkarya untuk Indonesia, generasi muda, kreativitas, teknologi, digital, program pemuda">
+    <meta property="og:title" content="Mahreen Indonesia — Berkarya untuk Indonesia">
+    <meta property="og:description" content="Platform kreatif, digital, dan sosial yang mengajak generasi muda Indonesia untuk berkarya, berinovasi, dan memberikan dampak nyata bagi bangsa.">
+    <title>Mahreen Indonesia — Berkarya untuk Indonesia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Noise overlay -->
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" id="nav-logo" aria-label="Mahreen Indonesia">
+                <svg class="logo-svg" viewBox="0 0 220 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g>
+                        <circle cx="26" cy="30" r="22" stroke="currentColor" stroke-width="0.8" opacity="0.3"/>
+                        <path d="M14 40 L14 20 L26 34 L38 20 L38 40" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                        <path d="M18 38 Q26 28 34 38" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.5" stroke-linecap="round"/>
+                    </g>
+                    <line x1="56" y1="14" x2="56" y2="46" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+                    <text x="68" y="36" font-family="Cormorant Garamond, serif" font-size="22" font-weight="500" fill="currentColor" letter-spacing="1">Mahreen</text>
+                    <text x="69" y="49" font-family="Inter, sans-serif" font-size="7.5" font-weight="400" fill="currentColor" letter-spacing="5" opacity="0.7">INDONESIA</text>
+                </svg>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero"      class="nav-link" id="nav-hero">Beranda</a></li>
+                <li><a href="#brand"     class="nav-link" id="nav-brand">Tentang Program</a></li>
+                <li><a href="#visi"      class="nav-link" id="nav-visi">Visi &amp; Misi</a></li>
+                <li><a href="#ecosystem" class="nav-link" id="nav-eco">Ekosistem</a></li>
+                <li><a href="#direction" class="nav-link" id="nav-dir">Layanan</a></li>
+                <li><a href="#cta"       class="nav-link" id="nav-cta">Bergabung</a></li>
+            </ul>
+            <a href="#cta" class="nav-cta-btn" id="nav-cta-btn">
+                <span>Bergabung Sekarang</span>
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                <span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile nav -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay"></div>
+    <div class="mobile-nav" id="mobile-nav">
+        <ul>
+            <li><a href="#hero"      class="mob-link">Beranda</a></li>
+            <li><a href="#brand"     class="mob-link">Tentang Program</a></li>
+            <li><a href="#visi"      class="mob-link">Visi &amp; Misi</a></li>
+            <li><a href="#ecosystem" class="mob-link">Ekosistem</a></li>
+            <li><a href="#direction" class="mob-link">Layanan</a></li>
+            <li><a href="#cta"       class="mob-link">Bergabung</a></li>
+        </ul>
+        <a href="#cta" class="mob-cta-btn" id="mob-cta-btn">Bergabung Sekarang</a>
+    </div>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-vignette"></div>
+            <div class="hero-grid-overlay"></div>
+        </div>
+        <div class="orb orb-1" aria-hidden="true"></div>
+        <div class="orb orb-2" aria-hidden="true"></div>
+
+        <div class="hero-inner container">
+            <div class="hero-content" id="hero-content">
+                <div class="hero-eyebrow" id="hero-eyebrow">
+                    <div class="eyebrow-dot"></div>
+                    <span>#BerkaryaUntukIndonesia · Kreativitas · Teknologi</span>
+                </div>
+                <h1 class="hero-title" id="hero-title">
+                    <span class="ht-serif">Berkarya untuk Indonesia.</span>
+                    <span class="ht-sans">Dari kreativitas menuju dampak nyata.</span>
+                    <span class="ht-serif ht-italic">Generasi muda, waktunya bergerak.</span>
+                </h1>
+                <p class="hero-desc" id="hero-desc">
+                    Mahreen Indonesia mengajak generasi muda Indonesia untuk berkarya melalui kreativitas dan teknologi — membangun solusi, menciptakan karya, dan memberikan kontribusi nyata bagi bangsa.
+                </p>
+                <div class="hero-actions" id="hero-actions">
+                    <a href="#cta"   class="btn-dark" id="btn-hero-main"><span>Bergabung Sekarang</span><div class="btn-shine"></div></a>
+                    <a href="#brand" class="btn-ghost" id="btn-hero-ghost">
+                        Kenali Kami
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M8 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                </div>
+                <div class="hero-stats-row" id="hero-stats-row">
+                    <div class="hstat">
+                        <span class="hstat-n" data-target="10000">0</span><span class="hstat-sfx">+</span>
+                        <span class="hstat-l">Peserta Aktif</span>
+                    </div>
+                    <div class="hstat-sep"></div>
+                    <div class="hstat">
+                        <span class="hstat-n" data-target="34">0</span>
+                        <span class="hstat-l">Provinsi</span>
+                    </div>
+                    <div class="hstat-sep"></div>
+                    <div class="hstat">
+                        <span class="hstat-n" data-target="5">0</span><span class="hstat-sfx">+</span>
+                        <span class="hstat-l">Tahun Ekosistem</span>
+                    </div>
+                    <div class="hstat-sep"></div>
+                    <div class="hstat">
+                        <span class="hstat-n" data-target="50">0</span><span class="hstat-sfx">+</span>
+                        <span class="hstat-l">Mitra Industri</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===== MARQUEE ===== -->
+    <div class="marquee-wrap" id="marquee-section">
+        <div class="marquee-inner">
+            <div class="marquee-track">
+                <span>Creative</span><span class="ms">✦</span>
+                <span>Digital</span><span class="ms">✦</span>
+                <span>Social</span><span class="ms">✦</span>
+                <span>Mahreen Studio</span><span class="ms">✦</span>
+                <span>Tanya Mahreen</span><span class="ms">✦</span>
+                <span>Peduli Mahreen</span><span class="ms">✦</span>
+                <span>Mahreen CSR</span><span class="ms">✦</span>
+                <span>Innovation</span><span class="ms">✦</span>
+                <span>Collaboration</span><span class="ms">✦</span>
+                <span>Impact</span><span class="ms">✦</span>
+                <span>Creative</span><span class="ms">✦</span>
+                <span>Digital</span><span class="ms">✦</span>
+                <span>Social</span><span class="ms">✦</span>
+                <span>Mahreen Studio</span><span class="ms">✦</span>
+                <span>Tanya Mahreen</span><span class="ms">✦</span>
+                <span>Peduli Mahreen</span><span class="ms">✦</span>
+                <span>Mahreen CSR</span><span class="ms">✦</span>
+                <span>Innovation</span><span class="ms">✦</span>
+                <span>Collaboration</span><span class="ms">✦</span>
+                <span>Impact</span><span class="ms">✦</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== OUR BRAND — PILAR MAHREEN ===== -->
+    <section class="brand-section" id="brand">
+        <div class="container">
+            <div class="brand-header">
+                <div class="section-label">01 — Tentang Program</div>
+                <h2 class="section-title-lg">Apa itu <em class="title-serif">Mahreen Indonesia?</em></h2>
+                <p class="section-desc">
+                    Mahreen Indonesia adalah platform kreatif, digital, dan sosial yang didirikan untuk mengajak generasi muda Indonesia berkarya melalui kreativitas dan teknologi. Kami percaya bahwa setiap anak muda Indonesia memiliki potensi luar biasa yang siap diwujudkan.
+                </p>
+            </div>
+
+            <div class="pilar-grid" id="pilar-grid">
+                <!-- Mahreen Studio -->
+                <div class="pilar-card" id="pc-studio">
+                    <div class="pc-header">
+                        <div class="pc-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <path d="M16 4 Q22 10 16 16 Q10 22 16 28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                                <path d="M10 8 Q16 14 10 20" stroke="currentColor" stroke-width="1" stroke-linecap="round" fill="none" opacity="0.5"/>
+                                <path d="M22 12 Q16 18 22 24" stroke="currentColor" stroke-width="1" stroke-linecap="round" fill="none" opacity="0.5"/>
+                            </svg>
+                        </div>
+                        <div class="pc-label-wrap">
+                            <h3 class="pc-title">Mahreen Studio</h3>
+                            <div class="pc-sub-label">Creative Lifestyle &amp; Fashion</div>
+                        </div>
+                    </div>
+                    <p class="pc-desc">Creative lifestyle dan fashion development dengan konsep modern, elegan, dan mengikuti tren masa kini.</p>
+                    <div class="pc-tag">Creative · Lifestyle · Fashion</div>
+                </div>
+
+                <!-- Tanya Mahreen -->
+                <div class="pilar-card" id="pc-tanya">
+                    <div class="pc-header">
+                        <div class="pc-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <circle cx="16" cy="16" r="10" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+                                <circle cx="16" cy="16" r="6" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M16 6 L16 2M16 30 L16 26M6 16 L2 16M30 16 L26 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                <circle cx="16" cy="16" r="2" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <div class="pc-label-wrap">
+                            <h3 class="pc-title">Tanya Mahreen</h3>
+                            <div class="pc-sub-label">Academic · Creative · Digital Solution</div>
+                        </div>
+                    </div>
+                    <p class="pc-desc">Solusi akademik, kreatif, bisnis, dan digital untuk kebutuhan pengembangan serta branding modern.</p>
+                    <div class="pc-tag">Academic · Business · Digital</div>
+                </div>
+
+                <!-- Peduli Mahreen -->
+                <div class="pilar-card" id="pc-peduli">
+                    <div class="pc-header">
+                        <div class="pc-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <path d="M16 27 C16 27 4 20 4 12 C4 8 7 5 11 5 C13 5 15 6.5 16 8 C17 6.5 19 5 21 5 C25 5 28 8 28 12 C28 20 16 27 16 27Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                                <path d="M16 12 C16 12 12 15 12 18 C12 20 14 21 16 21 C18 21 20 20 20 18 C20 15 16 12 16 12Z" stroke="currentColor" stroke-width="1" fill="none" opacity="0.5"/>
+                            </svg>
+                        </div>
+                        <div class="pc-label-wrap">
+                            <h3 class="pc-title">Peduli Mahreen</h3>
+                            <div class="pc-sub-label">Social &amp; Humanity Movement</div>
+                        </div>
+                    </div>
+                    <p class="pc-desc">Program sosial dan kemanusiaan yang berfokus pada kebermanfaatan dan kepedulian masyarakat.</p>
+                    <div class="pc-tag">Sosial · Kemanusiaan · Dampak</div>
+                </div>
+
+                <!-- Mahreen CSR -->
+                <div class="pilar-card" id="pc-csr">
+                    <div class="pc-header">
+                        <div class="pc-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <circle cx="16" cy="16" r="4" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M16 4 L16 8M16 24 L16 28M4 16 L8 16M24 16 L28 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                <path d="M7.5 7.5 L10.5 10.5M21.5 21.5 L24.5 24.5M7.5 24.5 L10.5 21.5M21.5 10.5 L24.5 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+                            </svg>
+                        </div>
+                        <div class="pc-label-wrap">
+                            <h3 class="pc-title">Mahreen CSR</h3>
+                            <div class="pc-sub-label">Corporate Social Responsibility</div>
+                        </div>
+                    </div>
+                    <p class="pc-desc">Corporate Social Responsibility yang menghadirkan dampak positif melalui pemberdayaan dan kolaborasi sosial.</p>
+                    <div class="pc-tag">CSR · Pemberdayaan · Kolaborasi</div>
+                </div>
+            </div>
+
+            <!-- Tagline bottom -->
+            <div class="brand-tagline-row">
+                <span class="btr-item">Innovation ✓</span>
+                <span class="btr-sep">·</span>
+                <span class="btr-item">Collaboration ✓</span>
+                <span class="btr-sep">·</span>
+                <span class="btr-item">Impact ✓</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== VISION & MISSION ===== -->
+    <section class="visi-section" id="visi">
+        <div class="container">
+            <div class="visi-grid" id="visi-grid">
+                <!-- Left: big heading -->
+                <div class="visi-left">
+                    <div class="section-label">02 — Vision &amp; Mission</div>
+                    <h2 class="visi-big-title">
+                        <span>VISION</span>
+                        <span class="visi-amp">&amp;</span>
+                        <span>MISSION</span>
+                    </h2>
+                    <div class="visi-sub">MAHREEN INDONESIA</div>
+                    <div class="visi-quote-block">
+                        <p class="visi-quote">"Built through vision.<br>Driven by innovation.<br>Created for impact."</p>
+                    </div>
+                </div>
+
+                <!-- Right: content -->
+                <div class="visi-right">
+                    <!-- Visi -->
+                    <div class="vm-block" id="vm-visi">
+                        <div class="vm-header">
+                            <div class="vm-icon">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                                    <path d="M14 2L24 8V20L14 26L4 20V8L14 2Z" stroke="currentColor" stroke-width="1.2" fill="none"/>
+                                    <path d="M14 8L19 11V17L14 20L9 17V11L14 8Z" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.5"/>
+                                    <circle cx="14" cy="14" r="2" fill="currentColor" opacity="0.7"/>
+                                </svg>
+                            </div>
+                            <h3 class="vm-title">VISI</h3>
+                        </div>
+                        <p class="vm-text">
+                            Menjadi perusahaan yang inovatif dalam menghadirkan karya dan solusi serta kontribusi positif bagi masyarakat Indonesia hingga internasional.
+                        </p>
+                    </div>
+
+                    <!-- Misi -->
+                    <div class="vm-block" id="vm-misi">
+                        <div class="vm-header">
+                            <div class="vm-icon">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                                    <rect x="3" y="6" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.2"/>
+                                    <rect x="3" y="14" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.2"/>
+                                    <rect x="3" y="22" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.2"/>
+                                    <line x1="12" y1="8.5" x2="25" y2="8.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                                    <line x1="12" y1="16.5" x2="25" y2="16.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                                    <line x1="12" y1="24.5" x2="25" y2="24.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="vm-title">MISI</h3>
+                        </div>
+                        <ol class="vm-list">
+                            <li>Mengembangkan bidang fashion, digital, kreatif, dan sosial secara profesional dan adaptif di era modern.</li>
+                            <li>Menghadirkan layanan, karya, dan solusi yang bermanfaat bagi masyarakat, generasi muda, serta pelaku usaha.</li>
+                            <li>Membangun kolaborasi dan pemberdayaan yang mendorong kreativitas, inovasi, dan perkembangan berkelanjutan.</li>
+                            <li>Menjadikan Mahreen Indonesia sebagai ruang bertumbuh, berkarya, dan berbagi manfaat melalui setiap bidang yang dijalankan.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== OUR ECOSYSTEM ===== -->
+    <section class="ecosystem-section" id="ecosystem">
+        <div class="container">
+            <div class="eco-header">
+                <div class="section-label">03 — Our Ecosystem</div>
+                <h2 class="section-title-lg">Ekosistem yang <em class="title-serif">Terintegrasi</em></h2>
+                <p class="section-desc">
+                    Mahreen Indonesia membangun ekosistem kreatif, digital, bisnis, dan sosial yang terintegrasi untuk menghadirkan karya, solusi, serta dampak berkelanjutan bagi masyarakat.
+                </p>
+            </div>
+
+            <!-- Ecosystem map -->
+            <div class="eco-map" id="eco-map">
+                <!-- Top: Mahreen Studio -->
+                <div class="eco-node eco-top" id="en-studio">
+                    <div class="eco-node-icon">
+                        <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                            <path d="M18 4 Q26 12 18 20 Q10 28 18 32" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+                            <path d="M11 8 Q19 16 11 24" stroke="currentColor" stroke-width="1" stroke-linecap="round" fill="none" opacity="0.4"/>
+                            <path d="M25 12 Q17 20 25 28" stroke="currentColor" stroke-width="1" stroke-linecap="round" fill="none" opacity="0.4"/>
+                        </svg>
+                    </div>
+                    <div class="eco-node-name">Mahreen Studio</div>
+                    <div class="eco-node-desc">Creative Lifestyle &amp; Fashion</div>
+                </div>
+
+                <!-- Middle row: Peduli — CENTER — Tanya -->
+                <div class="eco-middle-row">
+                    <div class="eco-node eco-left" id="en-peduli">
+                        <div class="eco-node-icon">
+                            <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                                <path d="M18 30 C18 30 5 22 5 13 C5 9 8 6 12 6 C14.5 6 17 7.8 18 9.5 C19 7.8 21.5 6 24 6 C28 6 31 9 31 13 C31 22 18 30 18 30Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                            </svg>
+                        </div>
+                        <div class="eco-node-name">Peduli Mahreen</div>
+                        <div class="eco-node-desc">Social &amp; Humanity Movement</div>
+                    </div>
+
+                    <!-- Center hub -->
+                    <div class="eco-center" id="eco-center">
+                        <div class="eco-center-ring eco-ring-1"></div>
+                        <div class="eco-center-ring eco-ring-2"></div>
+                        <div class="eco-center-ring eco-ring-3"></div>
+                        <div class="eco-center-inner">
+                            <svg viewBox="0 0 60 60" fill="none" width="54" height="54">
+                                <circle cx="30" cy="30" r="26" stroke="white" stroke-width="0.6" opacity="0.2"/>
+                                <path d="M16 40 L16 20 L30 34 L44 20 L44 40" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                                <path d="M20 38 Q30 28 40 38" stroke="white" stroke-width="1" fill="none" opacity="0.4" stroke-linecap="round"/>
+                            </svg>
+                            <span>Mahreen<br>Indonesia</span>
+                        </div>
+                    </div>
+
+                    <div class="eco-node eco-right" id="en-tanya">
+                        <div class="eco-node-icon">
+                            <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                                <circle cx="18" cy="18" r="11" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+                                <circle cx="18" cy="18" r="7" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M18 6L18 2M18 34L18 30M6 18L2 18M34 18L30 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                <circle cx="18" cy="18" r="2.5" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <div class="eco-node-name">Tanya Mahreen</div>
+                        <div class="eco-node-desc">Academic · Creative · Digital</div>
+                    </div>
+                </div>
+
+                <!-- Bottom: Mahreen CSR -->
+                <div class="eco-node eco-bottom" id="en-csr">
+                    <div class="eco-node-icon">
+                        <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                            <circle cx="18" cy="18" r="5" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M18 4L18 9M18 27L18 32M4 18L9 18M27 18L32 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M8.5 8.5L12 12M24 24L27.5 27.5M8.5 27.5L12 24M24 12L27.5 8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+                        </svg>
+                    </div>
+                    <div class="eco-node-name">Mahreen CSR</div>
+                    <div class="eco-node-desc">Corporate Social Responsibility</div>
+                </div>
+
+                <!-- Connector lines (SVG) -->
+                <svg class="eco-connectors" viewBox="0 0 600 500" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                    <!-- Top to center -->
+                    <line x1="300" y1="95" x2="300" y2="180" stroke="rgba(201,169,110,0.25)" stroke-width="1" stroke-dasharray="4 4"/>
+                    <!-- Left to center -->
+                    <line x1="130" y1="260" x2="218" y2="260" stroke="rgba(201,169,110,0.25)" stroke-width="1" stroke-dasharray="4 4"/>
+                    <!-- Right to center -->
+                    <line x1="382" y1="260" x2="470" y2="260" stroke="rgba(201,169,110,0.25)" stroke-width="1" stroke-dasharray="4 4"/>
+                    <!-- Bottom to center -->
+                    <line x1="300" y1="340" x2="300" y2="425" stroke="rgba(201,169,110,0.25)" stroke-width="1" stroke-dasharray="4 4"/>
+                </svg>
+            </div>
+
+            <!-- Values row -->
+            <div class="eco-values-row">
+                <div class="eco-val">
+                    <span class="ev-check">✓</span>
+                    <span>Innovation</span>
+                </div>
+                <div class="eco-val-sep"></div>
+                <div class="eco-val">
+                    <span class="ev-check">✓</span>
+                    <span>Collaboration</span>
+                </div>
+                <div class="eco-val-sep"></div>
+                <div class="eco-val">
+                    <span class="ev-check">✓</span>
+                    <span>Impact</span>
+                </div>
+            </div>
+            <div class="eco-tagline">Creative · Digital · Social Development</div>
+        </div>
+    </section>
+
+    <!-- ===== OUR DIRECTION (6 Layanan) ===== -->
+    <section class="direction-section" id="direction">
+        <div class="container">
+            <div class="dir-header">
+                <div class="section-label">04 — Our Direction</div>
+                <h2 class="section-title-lg">Bidang <em class="title-serif">Layanan Kami</em></h2>
+                <p class="section-desc">Mahreen Indonesia bergerak dalam enam bidang utama yang saling terintegrasi untuk memberikan solusi menyeluruh.</p>
+            </div>
+
+            <div class="dir-grid" id="dir-grid">
+                <div class="dir-card" id="dc-1">
+                    <div class="dir-num">01</div>
+                    <div class="dir-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="14" r="7" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M6 36C6 29 12 24 20 24C28 24 34 29 34 36" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <circle cx="20" cy="14" r="3" fill="currentColor" opacity="0.3"/>
+                        </svg>
+                    </div>
+                    <h3>Academic Support</h3>
+                    <p>Pendampingan akademik dan pengembangan kemampuan intelektual generasi muda.</p>
+                </div>
+
+                <div class="dir-card" id="dc-2">
+                    <div class="dir-num">02</div>
+                    <div class="dir-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M20 8 L28 14 L28 26 L20 32 L12 26 L12 14 Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                            <path d="M16 20 L18 22 L24 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="20" cy="4" r="2" stroke="currentColor" stroke-width="1.2"/>
+                            <line x1="20" y1="6" x2="20" y2="8" stroke="currentColor" stroke-width="1.2"/>
+                        </svg>
+                    </div>
+                    <h3>Creative Design</h3>
+                    <p>Desain kreatif yang estetik, modern, dan selaras dengan identitas brand.</p>
+                </div>
+
+                <div class="dir-card" id="dc-3">
+                    <div class="dir-num">03</div>
+                    <div class="dir-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect x="6" y="8" width="28" height="20" rx="3" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M14 28 L12 34 M20 28 L20 34 M26 28 L28 34" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <line x1="10" y1="34" x2="30" y2="34" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <circle cx="20" cy="18" r="4" stroke="currentColor" stroke-width="1.2"/>
+                        </svg>
+                    </div>
+                    <h3>Digital Branding</h3>
+                    <p>Membangun identitas digital yang kuat dan berkesan di era modern.</p>
+                </div>
+
+                <div class="dir-card" id="dc-4">
+                    <div class="dir-num">04</div>
+                    <div class="dir-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect x="8" y="6" width="24" height="28" rx="3" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="20" cy="16" r="5" stroke="currentColor" stroke-width="1.2"/>
+                            <path d="M12 28 C12 24 16 22 20 22 C24 22 28 24 28 28" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                            <path d="M26 8 L34 4 M26 12 L34 12 M26 16 L34 20" stroke="currentColor" stroke-width="1" stroke-linecap="round" opacity="0.5"/>
+                        </svg>
+                    </div>
+                    <h3>Social Media Management</h3>
+                    <p>Pengelolaan media sosial yang strategis, konsisten, dan berdampak nyata.</p>
+                </div>
+
+                <div class="dir-card" id="dc-5">
+                    <div class="dir-num">05</div>
+                    <div class="dir-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M20 6 L30 12 L30 24 L20 30 L10 24 L10 12 Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                            <path d="M20 6 L20 30" stroke="currentColor" stroke-width="0.8" opacity="0.3"/>
+                            <path d="M10 12 L30 24" stroke="currentColor" stroke-width="0.8" opacity="0.3"/>
+                            <path d="M30 12 L10 24" stroke="currentColor" stroke-width="0.8" opacity="0.3"/>
+                            <circle cx="20" cy="18" r="3" fill="currentColor" opacity="0.4"/>
+                        </svg>
+                    </div>
+                    <h3>UMKM Development</h3>
+                    <p>Pengembangan dan pemberdayaan UMKM melalui pendampingan bisnis yang komprehensif.</p>
+                </div>
+
+                <div class="dir-card" id="dc-6">
+                    <div class="dir-num">06</div>
+                    <div class="dir-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect x="6" y="10" width="28" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="14" cy="20" r="4" stroke="currentColor" stroke-width="1.2"/>
+                            <path d="M20 15 L32 15 M20 20 L28 20 M20 25 L30 25" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Multimedia Production</h3>
+                    <p>Produksi konten multimedia berkualitas tinggi untuk berbagai kebutuhan komunikasi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HOW WE WORK ===== -->
+    <section class="howwework-section" id="howwework">
+        <div class="container">
+            <div class="hww-header">
+                <div class="section-label">05 — How We Work</div>
+                <h2 class="section-title-lg">Cara Kami <em class="title-serif">Bekerja</em></h2>
+                <p class="section-desc">Proses kerja Tanya Mahreen yang terstruktur dan profesional — dari konsultasi awal hingga hasil akhir yang memuaskan.</p>
+                <div class="tanya-cats">
+                    <span>Academic</span>
+                    <span class="tc-dot">·</span>
+                    <span>Creative</span>
+                    <span class="tc-dot">·</span>
+                    <span>Business</span>
+                    <span class="tc-dot">·</span>
+                    <span>Digital Solution</span>
+                </div>
+            </div>
+
+            <!-- Process steps -->
+            <div class="hww-steps" id="hww-steps">
+                <div class="hww-step" id="hs-1">
+                    <div class="hs-number">01</div>
+                    <div class="hs-icon">
+                        <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                            <circle cx="18" cy="18" r="14" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="12" cy="16" r="3" stroke="currentColor" stroke-width="1.2"/>
+                            <circle cx="24" cy="16" r="3" stroke="currentColor" stroke-width="1.2"/>
+                            <path d="M10 23 C10 20 14 18 18 18 C22 18 26 20 26 23" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Consultation</h3>
+                    <p>Diskusi mendalam untuk memahami kebutuhan, tujuan, dan ekspektasi klien.</p>
+                    <div class="hs-connector"></div>
+                </div>
+
+                <div class="hww-step" id="hs-2">
+                    <div class="hs-number">02</div>
+                    <div class="hs-icon">
+                        <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                            <rect x="6" y="8" width="24" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                            <line x1="10" y1="14" x2="26" y2="14" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                            <line x1="10" y1="19" x2="22" y2="19" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                            <line x1="10" y1="24" x2="18" y2="24" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                            <circle cx="28" cy="28" r="6" fill="currentColor" opacity="0.15"/>
+                            <path d="M25 28 L27 30 L31 26" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Brief &amp; Planning</h3>
+                    <p>Penyusunan brief yang detail dan perencanaan strategis yang matang.</p>
+                    <div class="hs-connector"></div>
+                </div>
+
+                <div class="hww-step" id="hs-3">
+                    <div class="hs-number">03</div>
+                    <div class="hs-icon">
+                        <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                            <path d="M18 6 L26 10 L26 22 L18 26 L10 22 L10 10 Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                            <circle cx="18" cy="16" r="4" stroke="currentColor" stroke-width="1.2"/>
+                            <path d="M18 6 L18 12 M18 20 L18 26 M10 10 L14 13 M22 19 L26 22 M10 22 L14 19 M22 13 L26 10" stroke="currentColor" stroke-width="1" stroke-linecap="round" opacity="0.4"/>
+                        </svg>
+                    </div>
+                    <h3>Production Process</h3>
+                    <p>Eksekusi kreatif dengan standar kualitas tinggi oleh tim profesional kami.</p>
+                    <div class="hs-connector"></div>
+                </div>
+
+                <div class="hww-step" id="hs-4">
+                    <div class="hs-number">04</div>
+                    <div class="hs-icon">
+                        <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                            <rect x="6" y="8" width="24" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M12 18 L16 22 L24 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>DP Payment</h3>
+                    <p>Konfirmasi pembayaran DP sebagai tanda komitmen dan kelanjutan proyek.</p>
+                    <div class="hs-connector"></div>
+                </div>
+
+                <div class="hww-step" id="hs-5">
+                    <div class="hs-number">05</div>
+                    <div class="hs-icon">
+                        <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                            <circle cx="18" cy="18" r="12" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M12 18 C12 14 15 11 18 11 C21 11 24 14 24 18 C24 22 21 25 18 25" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+                            <circle cx="18" cy="18" r="3" stroke="currentColor" stroke-width="1.2"/>
+                            <path d="M14 29 C14 27 16 26 18 26" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Revision &amp; Preview</h3>
+                    <p>Sesi revisi dan preview untuk memastikan hasil sesuai ekspektasi klien.</p>
+                    <div class="hs-connector"></div>
+                </div>
+
+                <div class="hww-step hs-final" id="hs-6">
+                    <div class="hs-number">06</div>
+                    <div class="hs-icon">
+                        <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                            <path d="M18 4 L22 14 L32 14 L24 21 L27 31 L18 25 L9 31 L12 21 L4 14 L14 14 Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                            <path d="M18 10 L20 16 L26 16 L21 20 L23 26 L18 22 L13 26 L15 20 L10 16 L16 16 Z" fill="currentColor" opacity="0.15"/>
+                        </svg>
+                    </div>
+                    <h3>Final Delivery</h3>
+                    <p>Penyerahan hasil akhir yang berkualitas tinggi dan siap digunakan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="testi-header">
+                <div class="section-label">06 — Tanya Mahreen</div>
+                <h2 class="section-title-lg">Apa kata <em class="title-serif">mereka?</em></h2>
+            </div>
+            <div class="testi-track" id="testi-track">
+                <div class="testi-card tq-featured" id="tc-1">
+                    <div class="tq-quote">"</div>
+                    <p class="tq-text">Bergabung dengan Mahreen Indonesia adalah titik balik dalam hidup saya. Dari mahasiswa yang tidak punya arah, kini saya berhasil membangun startup yang sudah punya 2.000+ pengguna aktif.</p>
+                    <div class="tq-divider"></div>
+                    <div class="tq-author">
+                        <div class="tq-av tq-av1">R</div>
+                        <div>
+                            <div class="tq-name">Rizky Aditya</div>
+                            <div class="tq-role">Founder · TechMuda App · Alumni 2023</div>
+                        </div>
+                        <div class="tq-stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+                <div class="testi-card" id="tc-2">
+                    <div class="tq-quote">"</div>
+                    <p class="tq-text">Mentor-mentornya luar biasa dan benar-benar peduli dengan perkembangan kita. Mahreen bukan sekadar komunitas, tapi ekosistem yang nyata.</p>
+                    <div class="tq-divider"></div>
+                    <div class="tq-author">
+                        <div class="tq-av tq-av2">S</div>
+                        <div>
+                            <div class="tq-name">Sari Wulandari</div>
+                            <div class="tq-role">UI/UX Designer · Makassar</div>
+                        </div>
+                        <div class="tq-stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+                <div class="testi-card" id="tc-3">
+                    <div class="tq-quote">"</div>
+                    <p class="tq-text">Program yang sangat praktis. Saya belajar lebih banyak di sini dalam 3 bulan dibanding setahun di kampus. Highly recommended!</p>
+                    <div class="tq-divider"></div>
+                    <div class="tq-author">
+                        <div class="tq-av tq-av3">F</div>
+                        <div>
+                            <div class="tq-name">Fajar Nugraha</div>
+                            <div class="tq-role">Full-Stack Developer · Yogyakarta</div>
+                        </div>
+                        <div class="tq-stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA SECTION ===== -->
+    <section class="cta-section" id="cta">
+        <div class="cta-bg-layer" aria-hidden="true">
+            <div class="cta-orb cta-orb-1"></div>
+            <div class="cta-orb cta-orb-2"></div>
+        </div>
+        <div class="container">
+            <div class="cta-grid" id="cta-grid">
+                <div class="cta-content" id="cta-content">
+                    <div class="section-label">03 — Bergabung Sekarang</div>
+                    <h2 class="cta-title">
+                        Siap <em class="title-serif">Berkarya</em><br>untuk Indonesia?
+                    </h2>
+                    <p class="body-text">Ribuan pemuda berbakat dari 34 provinsi sudah bergabung. Daftarkan dirimu sekarang dan mulai perjalanan berkarya bersama Mahreen Indonesia — gratis, inklusif, dan berdampak nyata untuk bangsa.</p>
+
+                    <div class="cta-urgency" id="cta-urgency">
+                        <div class="urg-badge"><span class="urg-dot"></span>Pendaftaran Terbatas</div>
+                        <div class="countdown-row">
+                            <div class="cd-unit"><span class="cd-num" id="cd-days">07</span><span class="cd-lbl">Hari</span></div>
+                            <span class="cd-sep">:</span>
+                            <div class="cd-unit"><span class="cd-num" id="cd-hours">14</span><span class="cd-lbl">Jam</span></div>
+                            <span class="cd-sep">:</span>
+                            <div class="cd-unit"><span class="cd-num" id="cd-mins">32</span><span class="cd-lbl">Menit</span></div>
+                            <span class="cd-sep">:</span>
+                            <div class="cd-unit"><span class="cd-num" id="cd-secs">00</span><span class="cd-lbl">Detik</span></div>
+                        </div>
+                        <div class="urg-slots">Tersisa <strong id="slots-left">148</strong> dari 500 tempat</div>
+                    </div>
+
+                    <div class="cta-trust" id="cta-trust">
+                        <div class="trust-chip">🔒 Data Aman</div>
+                        <div class="trust-chip">✅ 100% Gratis</div>
+                        <div class="trust-chip">✦ Legal &amp; Resmi</div>
+                    </div>
+
+                    <!-- Contact info -->
+                    <div class="cta-contact-info" id="cta-contact-info">
+                        <div class="cci-item">
+                            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><rect x="1" y="2" width="12" height="10" rx="1.5" stroke="currentColor" stroke-width="1.2"/><path d="M1 5l6 3.5L13 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+                            <span>info@mahreenindonesia.com</span>
+                        </div>
+                        <div class="cci-item">
+                            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><rect x="1" y="1" width="12" height="12" rx="3" stroke="currentColor" stroke-width="1.2"/><circle cx="7" cy="7" r="2.5" stroke="currentColor" stroke-width="1.2"/><circle cx="10.5" cy="3.5" r="0.7" fill="currentColor"/></svg>
+                            <span>@mahreenindonesia</span>
+                        </div>
+                        <div class="cci-item">
+                            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1C4.24 1 2 3.24 2 6c0 3.75 5 8 5 8s5-4.25 5-8c0-2.76-2.24-5-5-5z" stroke="currentColor" stroke-width="1.2"/><circle cx="7" cy="6" r="1.5" stroke="currentColor" stroke-width="1.2"/></svg>
+                            <span>https://mahreenindonesia.com</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="cta-form-panel" id="cta-form-panel">
+                    <div class="cfp-header">
+                        <h3>Daftarkan Dirimu</h3>
+                        <p>Isi form berikut untuk bergabung dengan ekosistem Mahreen Indonesia</p>
+                    </div>
+                    <form class="cta-form" id="registration-form" novalidate>
+                        <div class="field-group">
+                            <label for="fullname" class="field-label">Nama Lengkap</label>
+                            <div class="field-wrap">
+                                <input type="text" id="fullname" name="fullname" placeholder="Nama lengkap kamu" required autocomplete="name">
+                                <div class="field-line"></div>
+                            </div>
+                            <span class="field-error" id="err-name"></span>
+                        </div>
+                        <div class="field-group">
+                            <label for="email" class="field-label">Email Aktif</label>
+                            <div class="field-wrap">
+                                <input type="email" id="email" name="email" placeholder="email@kamu.com" required autocomplete="email">
+                                <div class="field-line"></div>
+                            </div>
+                            <span class="field-error" id="err-email"></span>
+                        </div>
+                        <div class="field-row">
+                            <div class="field-group">
+                                <label for="city" class="field-label">Kota / Provinsi</label>
+                                <div class="field-wrap">
+                                    <input type="text" id="city" name="city" placeholder="Jakarta, DKI" required>
+                                    <div class="field-line"></div>
+                                </div>
+                                <span class="field-error" id="err-city"></span>
+                            </div>
+                            <div class="field-group">
+                                <label for="interest" class="field-label">Bidang Minat</label>
+                                <div class="field-wrap select-wrap">
+                                    <select id="interest" name="interest" required>
+                                        <option value="" disabled selected>Pilih minatmu</option>
+                                        <option value="academic">Academic Support</option>
+                                        <option value="design">Creative Design</option>
+                                        <option value="branding">Digital Branding</option>
+                                        <option value="socmed">Social Media Management</option>
+                                        <option value="umkm">UMKM Development</option>
+                                        <option value="multimedia">Multimedia Production</option>
+                                    </select>
+                                    <div class="field-line"></div>
+                                    <svg class="sel-arr" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </div>
+                                <span class="field-error" id="err-interest"></span>
+                            </div>
+                        </div>
+                        <div class="field-group">
+                            <label class="check-label" for="agree">
+                                <input type="checkbox" id="agree" name="agree" required>
+                                <span class="check-box">
+                                    <svg width="10" height="8" viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                                <span>Saya setuju dengan <a href="#" id="link-syarat">syarat &amp; ketentuan</a> Mahreen Indonesia</span>
+                            </label>
+                            <span class="field-error" id="err-agree"></span>
+                        </div>
+                        <button type="submit" class="btn-submit" id="btn-submit">
+                            <span id="btn-submit-text">Daftar Sekarang — Gratis</span>
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9h12M9 3l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <div class="btn-shine"></div>
+                        </button>
+                    </form>
+                    <div class="form-success" id="form-success" style="display:none">
+                        <div class="fs-icon">✦</div>
+                        <h3>Pendaftaran Berhasil!</h3>
+                        <p>Selamat bergabung dengan keluarga Mahreen Indonesia. Cek emailmu untuk langkah selanjutnya.</p>
+                        <div class="confetti-container" id="confetti-container"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-top-row">
+                <div class="footer-brand-col">
+                    <a href="#hero" class="nav-logo" aria-label="Mahreen Indonesia">
+                        <svg class="logo-svg" viewBox="0 0 220 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g>
+                                <circle cx="26" cy="30" r="22" stroke="currentColor" stroke-width="0.8" opacity="0.3"/>
+                                <path d="M14 40 L14 20 L26 34 L38 20 L38 40" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                                <path d="M18 38 Q26 28 34 38" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.5" stroke-linecap="round"/>
+                            </g>
+                            <line x1="56" y1="14" x2="56" y2="46" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+                            <text x="68" y="36" font-family="Cormorant Garamond, serif" font-size="22" font-weight="500" fill="currentColor" letter-spacing="1">Mahreen</text>
+                            <text x="69" y="49" font-family="Inter, sans-serif" font-size="7.5" font-weight="400" fill="currentColor" letter-spacing="5" opacity="0.7">INDONESIA</text>
+                        </svg>
+                    </a>
+                    <p class="footer-tagline">Creative · Digital · Social Company<br>untuk generasi muda Indonesia.</p>
+                    <p class="footer-tagline" style="margin-top: 0; font-style: italic; color: rgba(255,255,255,0.25);">"Built through vision. Driven by innovation.<br>Created for impact."</p>
+                    <div class="footer-socials">
+                        <a href="https://instagram.com/mahreenindonesia" class="soc-btn" target="_blank" rel="noopener" aria-label="Instagram">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+                        </a>
+                        <a href="#" class="soc-btn" aria-label="Twitter/X">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="#" class="soc-btn" aria-label="LinkedIn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="4" stroke="currentColor" stroke-width="1.5"/><path d="M7 10v7M7 7v.01M11 17v-4c0-1.1.9-2 2-2s2 .9 2 2v4M11 10v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                        </a>
+                        <a href="#" class="soc-btn" aria-label="YouTube">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.95C18.88 4 12 4 12 4s-6.88 0-8.59.47a2.78 2.78 0 00-1.95 1.95C1 8.13 1 12 1 12s0 3.87.46 5.58a2.78 2.78 0 001.95 1.95C5.12 20 12 20 12 20s6.88 0 8.59-.47a2.78 2.78 0 001.95-1.95C23 15.87 23 12 23 12s0-3.87-.46-5.58z" stroke="currentColor" stroke-width="1.5"/><polygon points="9.75,15.02 15.5,12 9.75,8.98 9.75,15.02" fill="currentColor"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-nav-col">
+                    <h4>Program</h4>
+                    <ul>
+                        <li><a href="#brand">Pilar Mahreen</a></li>
+                        <li><a href="#visi">Visi &amp; Misi</a></li>
+                        <li><a href="#ecosystem">Ekosistem</a></li>
+                        <li><a href="#direction">Our Direction</a></li>
+                        <li><a href="#howwework">How We Work</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav-col">
+                    <h4>Ekosistem</h4>
+                    <ul>
+                        <li><a href="#pc-studio">Mahreen Studio</a></li>
+                        <li><a href="#pc-tanya">Tanya Mahreen</a></li>
+                        <li><a href="#pc-peduli">Peduli Mahreen</a></li>
+                        <li><a href="#pc-csr">Mahreen CSR</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav-col">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li><a href="https://mahreenindonesia.com">mahreenindonesia.com</a></li>
+                        <li><a href="mailto:info@mahreenindonesia.com">info@mahreenindonesia.com</a></li>
+                        <li><a href="https://instagram.com/mahreenindonesia">@mahreenindonesia</a></li>
+                        <li><a href="#">official@mahreenindonesia</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom-row">
+                <p>© 2025 Mahreen Indonesia. All rights reserved. — <em>#BerkaryaUntukIndonesia</em></p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privasi</a>
+                    <span>·</span>
+                    <a href="#">Syarat</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="btt" id="back-to-top" aria-label="Kembali ke atas">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 12V4M3 8l5-5 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
